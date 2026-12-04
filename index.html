@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,18 +7,7 @@
 <title>AFG Cyber AI — Cybersecurity Intelligence</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
-
-:root {
-  --bg:#080d18;
-  --panel:#0e1625;
-  --panel2:#111c2e;
-  --line:#1d2a3e;
-  --text:#e8eef8;
-  --muted:#8291a8;
-  --blue:#3987ff;
-  --cyan:#24d6c5;
-  --green:#31d69a;
-}
+:root{--bg:#080d18;--panel:#0e1625;--panel2:#111c2e;--line:#1d2a3e;--text:#e8eef8;--muted:#8291a8;--blue:#3987ff;--cyan:#24d6c5;--green:#31d69a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
 button,input,textarea{font:inherit}
@@ -47,8 +35,7 @@ button,input,textarea{font:inherit}
 .secure-tag{font-size:10px;color:var(--green);border:1px solid #1b594b;padding:7px 10px;border-radius:20px;background:#0d211e}
 .avatar{width:34px;height:34px;border-radius:50%;background:#1d3554;display:grid;place-items:center;font-size:12px;font-weight:700}
 .content{max-width:1250px;margin:auto;padding:35px 32px 50px}
-.page{display:none}
-.page.active{display:block}
+.page{display:none}.page.active{display:block}
 .eyebrow{font-size:10px;color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase}
 h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
 .subtitle{color:var(--muted);font-size:13px;line-height:1.7}
@@ -58,46 +45,37 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
 .hero p{font-size:12px;color:#9eafc4;max-width:510px;line-height:1.8;position:relative;z-index:1}
 .hero button{position:relative;z-index:1;margin-top:10px}
 .primary{background:var(--blue);color:white;border:0;padding:11px 17px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer}
-.primary:hover{background:#256bd4}
+.primary:hover{background:#256bd4}.primary:disabled{opacity:.55;cursor:wait}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 30px}
 .stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
-.stat-label{font-size:11px;color:var(--muted)}
-.stat-value{font-size:23px;font-weight:700;margin:12px 0 5px}
-.stat-note{font-size:10px;color:var(--green)}
+.stat-label{font-size:11px;color:var(--muted)}.stat-value{font-size:23px;font-weight:700;margin:12px 0 5px}.stat-note{font-size:10px;color:var(--green)}
 .section-head{display:flex;justify-content:space-between;align-items:center;margin:27px 0 14px}
-.section-head h3{font-size:15px;margin:0}
-.section-head span{font-size:10px;color:var(--muted)}
+.section-head h3{font-size:15px;margin:0}.section-head span{font-size:10px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .tool{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:19px;cursor:pointer;transition:.2s}
 .tool:hover{border-color:#397ed1;transform:translateY(-2px);background:#111e30}
 .tool-icon{width:38px;height:38px;border-radius:10px;background:#172c48;display:grid;place-items:center;font-size:18px;margin-bottom:15px}
-.tool h4{font-size:13px;margin:0 0 8px}
-.tool p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}
+.tool h4{font-size:13px;margin:0 0 8px}.tool p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}
 .tool-link{font-size:10px;color:#60a5fa;margin-top:15px;display:block}
 .chat-layout{display:grid;grid-template-columns:1fr 250px;gap:17px;margin-top:23px}
 .chat-panel{border:1px solid var(--line);border-radius:13px;background:var(--panel);min-height:480px;display:flex;flex-direction:column}
 .chat-head{padding:16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
-.chat-head strong{font-size:12px}
-.chat-head small{display:block;color:var(--green);font-size:10px;margin-top:4px}
-.messages{padding:22px;flex:1}
-.message{max-width:85%;padding:13px 15px;border-radius:10px;font-size:12px;line-height:1.8;margin-bottom:14px}
+.chat-head strong{font-size:12px}.chat-head small{display:block;color:var(--green);font-size:10px;margin-top:4px}
+.messages{padding:22px;flex:1;max-height:540px;overflow-y:auto}
+.message{max-width:85%;padding:13px 15px;border-radius:10px;font-size:12px;line-height:1.8;margin-bottom:14px;white-space:pre-wrap;overflow-wrap:anywhere}
 .bot{background:#142238;border:1px solid #223b5b;color:#dce7f7}
 .user{background:#174b83;margin-left:auto;color:white}
 .chat-input{display:flex;gap:9px;padding:14px;border-top:1px solid var(--line)}
 .chat-input input{flex:1;min-width:0;background:#091321;border:1px solid var(--line);border-radius:8px;padding:12px;color:white;outline:none;font-size:12px}
 .chat-input input:focus{border-color:var(--blue)}
 .side-info{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px;height:max-content}
-.side-info h4{font-size:12px;margin:0 0 15px}
-.side-info p{font-size:11px;color:var(--muted);line-height:1.8}
-.field{margin:18px 0}
-.field label{display:block;font-size:11px;color:#aab8cb;margin-bottom:8px}
+.side-info h4{font-size:12px;margin:0 0 15px}.side-info p{font-size:11px;color:var(--muted);line-height:1.8}
+.field{margin:18px 0}.field label{display:block;font-size:11px;color:#aab8cb;margin-bottom:8px}
 .field textarea,.field input{width:100%;background:#091321;border:1px solid var(--line);border-radius:8px;padding:12px;color:white;outline:none;font-size:12px}
 .field textarea{min-height:180px;resize:vertical;font-family:"JetBrains Mono",monospace;line-height:1.7}
 .result{display:none;margin-top:17px;padding:15px;border:1px solid #245344;background:#0d211d;border-radius:9px;color:#a9e8ce;font-size:12px;line-height:1.8}
-.about-box{max-width:720px;margin-top:25px}
-.about-box .card{margin-bottom:14px}
-.about-box h3{font-size:14px}
-.about-box p{font-size:12px;color:var(--muted);line-height:1.9}
+.about-box{max-width:720px;margin-top:25px}.about-box .card{margin-bottom:14px}
+.about-box h3{font-size:14px}.about-box p{font-size:12px;color:var(--muted);line-height:1.9}
 .footer{border-top:1px solid var(--line);padding:20px 32px;color:#63728a;font-size:10px;display:flex;justify-content:space-between}
 .menu-btn{display:none;background:none;border:0;color:white;font-size:21px}
 @media(max-width:900px){.sidebar{width:215px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.chat-layout{grid-template-columns:1fr}.side-info{display:none}}
@@ -107,10 +85,7 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
 <body>
 <div class="app">
 <aside class="sidebar" id="sidebar">
-  <div class="brand">
-    <div class="logo">A</div>
-    <div><div class="brand-name">AFG CYBER AI</div><div class="brand-sub">SECURITY INTELLIGENCE</div></div>
-  </div>
+  <div class="brand"><div class="logo">A</div><div><div class="brand-name">AFG CYBER AI</div><div class="brand-sub">SECURITY INTELLIGENCE</div></div></div>
   <div class="nav-label">WORKSPACE</div>
   <button class="nav-item active" data-page="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
   <button class="nav-item" data-page="chat"><span class="nav-icon">⌘</span>AI Assistant</button>
@@ -120,31 +95,17 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
   <button class="nav-item" data-page="learning"><span class="nav-icon">⌘</span>Learning Center</button>
   <button class="nav-item" data-page="about"><span class="nav-icon">ⓘ</span>About Platform</button>
   <div class="sidebar-bottom">
-    <div class="status"><div class="status-line"><span class="dot"></span> Interface operational</div><small>AI backend connection pending</small></div>
+    <div class="status"><div class="status-line"><span class="dot"></span> Interface operational</div><small>Cloudflare AI endpoint configured</small></div>
     <button class="nav-item" id="language">文 &nbsp; Language: English</button>
   </div>
 </aside>
-
 <main class="main">
-<header class="topbar">
-  <div style="display:flex;align-items:center;gap:13px">
-    <button class="menu-btn" id="menu">☰</button>
-    <div class="breadcrumb">AFG Cyber AI &nbsp;/&nbsp; <strong id="crumb">Dashboard</strong></div>
-  </div>
-  <div class="top-actions"><span class="secure-tag">● SECURITY WORKSPACE</span><div class="avatar">SH</div></div>
-</header>
-
+<header class="topbar"><div style="display:flex;align-items:center;gap:13px"><button class="menu-btn" id="menu">☰</button><div class="breadcrumb">AFG Cyber AI &nbsp;/&nbsp; <strong id="crumb">Dashboard</strong></div></div><div class="top-actions"><span class="secure-tag">● SECURITY WORKSPACE</span><div class="avatar">SH</div></div></header>
 <div class="content">
 <section class="page active" id="dashboard">
-  <div class="eyebrow">CYBERSECURITY INTELLIGENCE PLATFORM</div>
-  <h1>Security Operations Dashboard</h1>
+  <div class="eyebrow">CYBERSECURITY INTELLIGENCE PLATFORM</div><h1>Security Operations Dashboard</h1>
   <p class="subtitle">Your workspace for cybersecurity research, code analysis and technical learning.</p>
-  <div class="hero">
-    <div class="eyebrow">AFG CYBER INTELLIGENCE</div>
-    <h2>Understand. Analyze. Secure.</h2>
-    <p>Explore security concepts, review code, learn defensive techniques and strengthen your cybersecurity knowledge.</p>
-    <button class="primary" onclick="showPage('chat')">Launch AI Assistant →</button>
-  </div>
+  <div class="hero"><div class="eyebrow">AFG CYBER INTELLIGENCE</div><h2>Understand. Analyze. Secure.</h2><p>Explore security concepts, review code, learn defensive techniques and strengthen your cybersecurity knowledge.</p><button class="primary" onclick="showPage('chat')">Launch AI Assistant →</button></div>
   <div class="stats">
     <div class="stat"><div class="stat-label">Platform</div><div class="stat-value">Online</div><div class="stat-note">Interface available</div></div>
     <div class="stat"><div class="stat-label">Security Modules</div><div class="stat-value">06</div><div class="stat-note">Learning categories</div></div>
@@ -158,37 +119,20 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
     <div class="tool" onclick="showPage('tools')"><div class="tool-icon">⌬</div><h4>Cyber Tools</h4><p>Explore defensive security utilities and testing concepts.</p><span class="tool-link">Explore tools →</span></div>
   </div>
 </section>
-
 <section class="page" id="chat">
-  <div class="eyebrow">INTELLIGENT SECURITY WORKSPACE</div>
-  <h1>AI Security Assistant</h1>
-  <p class="subtitle">A technical workspace for cybersecurity questions, programming and defensive security.</p>
-  <div class="chat-layout">
-    <div class="chat-panel">
-      <div class="chat-head"><div class="logo" style="width:32px;height:32px">A</div><div><strong>AFG Cyber Intelligence</strong><small>● Interface ready · Backend not connected</small></div></div>
-      <div class="messages" id="messages">
-        <div class="message bot">Welcome to AFG Cyber AI. I can help you understand cybersecurity, Python, Linux, network defense and secure coding. The AI service will respond after a backend is connected.</div>
-      </div>
-      <form class="chat-input" id="chatForm"><input id="chatInput" placeholder="Ask a cybersecurity question..." autocomplete="off"><button class="primary">Send ↗</button></form>
-    </div>
-    <div class="side-info"><h4>Workspace Guidelines</h4><p>Use this assistant for authorized security research, defensive testing and educational purposes.</p><div class="nav-label">SUGGESTED TOPICS</div><p>› Linux security<br>› Python programming<br>› Network defense<br>› Secure web development<br>› OWASP fundamentals</p></div>
-  </div>
+  <div class="eyebrow">INTELLIGENT SECURITY WORKSPACE</div><h1>AI Security Assistant</h1><p class="subtitle">A technical workspace for cybersecurity questions, programming and defensive security.</p>
+  <div class="chat-layout"><div class="chat-panel">
+    <div class="chat-head"><div class="logo" style="width:32px;height:32px">A</div><div><strong>AFG Cyber Intelligence</strong><small>● Cloudflare AI endpoint · Connection checked on message</small></div></div>
+    <div class="messages" id="messages"><div class="message bot">Welcome to AFG Cyber AI. I can help you understand cybersecurity, Python, Linux, network defense and secure coding. Send a message to connect to the AI service.</div></div>
+    <form class="chat-input" id="chatForm"><input id="chatInput" placeholder="Ask a cybersecurity question..." autocomplete="off" required><button class="primary" type="submit">Send ↗</button></form>
+  </div><div class="side-info"><h4>Workspace Guidelines</h4><p>Use this assistant for authorized security research, defensive testing and educational purposes.</p><div class="nav-label">SUGGESTED TOPICS</div><p>› Linux security<br>› Python programming<br>› Network defense<br>› Secure web development<br>› OWASP fundamentals</p></div></div>
 </section>
-
 <section class="page" id="analyzer">
-  <div class="eyebrow">DEVELOPMENT & SECURITY</div><h1>Code Analyzer</h1>
-  <p class="subtitle">Prepare source code for review. Backend analysis will be enabled in a later step.</p>
-  <div class="card" style="margin-top:24px">
-    <div class="field"><label>PROGRAMMING LANGUAGE</label><input value="Python" readonly></div>
-    <div class="field"><label>SOURCE CODE</label><textarea id="codeInput" placeholder="# Paste your code here..."></textarea></div>
-    <button class="primary" onclick="analyzeCode()">Review Source Code →</button>
-    <div class="result" id="analysisResult">Code submitted to the interface. A real security analysis engine requires backend integration.</div>
-  </div>
+  <div class="eyebrow">DEVELOPMENT & SECURITY</div><h1>Code Analyzer</h1><p class="subtitle">Prepare source code for review. Automated security analysis is not connected yet.</p>
+  <div class="card" style="margin-top:24px"><div class="field"><label>PROGRAMMING LANGUAGE</label><input value="Python" readonly></div><div class="field"><label>SOURCE CODE</label><textarea id="codeInput" placeholder="# Paste your code here..."></textarea></div><button class="primary" onclick="analyzeCode()">Review Source Code →</button><div class="result" id="analysisResult"></div></div>
 </section>
-
 <section class="page" id="tools">
-  <div class="eyebrow">SECURITY UTILITIES</div><h1>Cyber Tools</h1>
-  <p class="subtitle">Explore essential concepts and tools used in authorized security assessments.</p>
+  <div class="eyebrow">SECURITY UTILITIES</div><h1>Cyber Tools</h1><p class="subtitle">Explore essential concepts and tools used in authorized security assessments.</p>
   <div class="grid" style="margin-top:25px">
     <div class="tool"><div class="tool-icon">⌖</div><h4>Network Diagnostics</h4><p>Learn about network connectivity, routing and defensive monitoring.</p></div>
     <div class="tool"><div class="tool-icon">◈</div><h4>DNS Fundamentals</h4><p>Understand domain resolution, DNS records and security concepts.</p></div>
@@ -198,10 +142,8 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
     <div class="tool"><div class="tool-icon">▤</div><h4>Python Security</h4><p>Develop scripts for authorized automation and defensive analysis.</p></div>
   </div>
 </section>
-
 <section class="page" id="learning">
-  <div class="eyebrow">KNOWLEDGE & DEVELOPMENT</div><h1>Learning Center</h1>
-  <p class="subtitle">Build practical knowledge through structured cybersecurity topics.</p>
+  <div class="eyebrow">KNOWLEDGE & DEVELOPMENT</div><h1>Learning Center</h1><p class="subtitle">Build practical knowledge through structured cybersecurity topics.</p>
   <div class="grid" style="margin-top:25px">
     <div class="tool"><div class="tool-icon">01</div><h4>Cybersecurity Basics</h4><p>Core principles, threats, risk management and security practices.</p></div>
     <div class="tool"><div class="tool-icon">02</div><h4>Networking</h4><p>TCP/IP, ports, protocols, DNS and network architecture.</p></div>
@@ -211,10 +153,8 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
     <div class="tool"><div class="tool-icon">06</div><h4>Digital Forensics</h4><p>Evidence handling, logs and incident response fundamentals.</p></div>
   </div>
 </section>
-
 <section class="page" id="about">
-  <div class="eyebrow">PLATFORM INFORMATION</div><h1>About AFG Cyber AI</h1>
-  <p class="subtitle">An independent cybersecurity learning and intelligence platform.</p>
+  <div class="eyebrow">PLATFORM INFORMATION</div><h1>About AFG Cyber AI</h1><p class="subtitle">An independent cybersecurity learning and intelligence platform.</p>
   <div class="about-box">
     <div class="card"><h3>Our Mission</h3><p>AFG Cyber AI is designed to make cybersecurity knowledge, programming guidance and defensive security learning more accessible through a modern technical workspace.</p></div>
     <div class="card"><h3>Platform Capabilities</h3><p>Cybersecurity education, source-code review, Linux and network security learning, OSINT fundamentals and secure development concepts.</p></div>
@@ -227,8 +167,10 @@ h1{font-size:29px;letter-spacing:-1px;margin:12px 0 9px}
 </main>
 </div>
 <script>
+const WORKER_URL = 'https://afgcyberai.shahhazrat905.workers.dev';
 const pages = document.querySelectorAll('.page');
 const navItems = document.querySelectorAll('.nav-item[data-page]');
+
 function showPage(id){
   pages.forEach(p=>p.classList.toggle('active',p.id===id));
   navItems.forEach(n=>n.classList.toggle('active',n.dataset.page===id));
@@ -240,31 +182,68 @@ function showPage(id){
 navItems.forEach(n=>n.addEventListener('click',()=>showPage(n.dataset.page)));
 document.getElementById('menu').onclick=()=>document.getElementById('sidebar').classList.toggle('open');
 
-document.getElementById('chatForm').addEventListener('submit',e=>{
+document.getElementById('chatForm').addEventListener('submit', async (e)=>{
   e.preventDefault();
   const input=document.getElementById('chatInput');
-  const value=input.value.trim();
-  if(!value)return;
   const box=document.getElementById('messages');
-  const msg=document.createElement('div');
-  msg.className='message user';
-  msg.textContent=value;
-  box.appendChild(msg);
+  const button=e.submitter || e.target.querySelector('button[type="submit"]');
+  const message=input.value.trim();
+  if(!message || input.disabled) return;
+
+  const userMessage=document.createElement('div');
+  userMessage.className='message user';
+  userMessage.textContent=message;
+  box.appendChild(userMessage);
+
   const reply=document.createElement('div');
   reply.className='message bot';
-  reply.textContent='The chat interface is working, but the AI backend is not connected yet. We will connect the real AI engine in the next development step.';
+  reply.textContent='AFG Cyber AI is processing your request...';
   box.appendChild(reply);
+
   input.value='';
+  input.disabled=true;
+  button.disabled=true;
   box.scrollTop=box.scrollHeight;
+
+  try{
+    const response=await fetch(`${WORKER_URL}/chat`,{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({message})
+    });
+
+    let data;
+    try{ data=await response.json(); }
+    catch(_){ throw new Error('The AI server returned an invalid response.'); }
+
+    if(!response.ok){
+      throw new Error(data.error || data.message || `Server error (${response.status})`);
+    }
+    if(typeof data.reply!=='string' || !data.reply.trim()){
+      throw new Error('No reply received. Check the Worker response format.');
+    }
+    reply.textContent=data.reply;
+  }catch(error){
+    console.error('AFG Cyber AI request failed:',error);
+    reply.textContent='Unable to connect to AFG Cyber AI. ' + error.message;
+  }finally{
+    input.disabled=false;
+    button.disabled=false;
+    input.focus();
+    box.scrollTop=box.scrollHeight;
+  }
 });
+
 function analyzeCode(){
   const code=document.getElementById('codeInput').value.trim();
   const result=document.getElementById('analysisResult');
   result.style.display='block';
-  result.textContent=code?'Code received. The real security analysis engine will be connected through the backend.':'Please paste source code before submitting.';
+  result.textContent=code
+    ? 'Your code has been entered, but the automated Code Analyzer backend is not connected yet. Do not treat this as a security audit.'
+    : 'Please paste source code before submitting.';
 }
 document.getElementById('language').addEventListener('click',()=>{
-  alert('Persian and Pashto interface localization will be enabled in the next update.');
+  alert('Persian and Pashto interface localization will be enabled in a future update.');
 });
 </script>
 </body>
